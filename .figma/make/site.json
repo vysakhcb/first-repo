@@ -1,0 +1,10 @@
+{
+  "description": "A responsive professional portfolio showcasing a candidate’s background, projects, and skills, helping recruiters and clients quickly assess their experience.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
